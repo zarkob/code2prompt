@@ -23,7 +23,7 @@ plugins {
 }
 
 group = "com.code2prompt"
-version = "1.0.4" // Updated version
+version = "1.0.5" // Updated version
 
 // If you’re using gradle.properties for platformType and platformVersion, e.g.:
 //   platformType=IC
@@ -130,7 +130,7 @@ tasks {
         changeNotes.set(changelogContent)
 
         sinceBuild.set("251") // Keep compatible with older versions if desired
-        untilBuild.set("253.*")
+        untilBuild.set("261.*")
     }
 
     signPlugin {
