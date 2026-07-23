@@ -1,3 +1,8 @@
+### 🚀 Code2Prompt – Version 1.0.6 – What's New?
+
+🔹 **Compatibility Update:**
+- 🆙 **Updated plugin compatibility to support IntelliJ IDEA 2026.2 and higher.**
+
 ### 🚀 Code2Prompt – Version 1.0.5 – What's New?
 
 🔹 **Compatibility Update:**

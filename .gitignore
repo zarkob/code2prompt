@@ -215,3 +215,5 @@ gradle-app.setting
 hs_err_pid*
 replay_pid*
 
+# Everyone configures specific settings using `gradle.properties.example`.
+gradle.properties
