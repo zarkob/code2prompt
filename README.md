@@ -1,3 +1,5 @@
+
+
 # Code2Prompt 📋🚀
 
 <!-- Plugin description -->
@@ -44,7 +46,7 @@
 
 ### Copy Errors from the Editor
 1. Right-click on an error in the **Editor View**.
-2. Select **"Copy Error to Prompt"**.
+2. Select **"Error to Prompt"**.
 3. The error message, file path, and line number will be copied.
 
 ### Create `.topromptignore`
